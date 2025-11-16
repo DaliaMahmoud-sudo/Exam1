@@ -21,6 +21,7 @@
 .p-color {
   color: #4a5565;
 }
+
 /* h2,h3,h4,h5,h6,p{
     font-family: exo;
 } */
@@ -374,6 +375,12 @@ label {
   -ms-transform: translatey(-5px);
   -o-transform: translatey(-5px);
 }
+.contact-cards .pink:hover{
+  border-color: #e60076;
+}
+.contact-cards .blue:hover{
+  border-color: #0d6efd;
+}
 .contact-cards .inner:hover .contact-card-icon{
   scale: calc(1.1);
 }
@@ -387,13 +394,12 @@ label {
 .connect-icons span{
   background-color: #a149fd;
   padding: 10px;
-  margin-inline:20px;
   border-radius: 10px;
   -webkit-border-radius: 10px;
   -moz-border-radius: 10px;
   -ms-border-radius: 10px;
   -o-border-radius: 10px;
-  font-size: x-large;
+  font-size: large;
 }
 .connect-icons span:hover {
   
@@ -433,6 +439,20 @@ hr{
 .selling{
   --main-color:green;
 }
+.investing{
+   color:#e17100;
+}
+.background-orange {
+  background-color: #e17100;
+
+}
+.colourful{
+      background: linear-gradient(135deg, #ff4df0, #ff8f3c);
+}
+.pink-text{
+  color:#e60076;
+}
+
 @media screen and (min-width:992px) {
      .line-height-50{
         line-height: 50%;
